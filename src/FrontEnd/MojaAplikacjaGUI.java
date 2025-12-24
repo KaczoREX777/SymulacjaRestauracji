@@ -70,7 +70,7 @@ public class MojaAplikacjaGUI extends JFrame {
                 if (liczby.length != szanse.length) {
                     log("BŁĄD: Listy muszą mieć tę samą długość!");
                     return;
-                }x
+                }
 
                 LosujZSzansami nowy = new LosujZSzansami(liczby, szanse);
 
