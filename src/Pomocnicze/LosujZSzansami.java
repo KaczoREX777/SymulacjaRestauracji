@@ -33,6 +33,6 @@ public class LosujZSzansami {
 
     @Override
     public String toString(){
-        return nazwaZestawu + " " + Arrays.toString(liczby) + " Szanse: " + Arrays.toString(szanse);
+        return nazwaZestawu + ": " + Arrays.toString(liczby) + " Szanse: " + Arrays.toString(szanse);
     }
 }
